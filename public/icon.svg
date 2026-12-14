@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="ennGrad" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#ennGrad)" />
+  <path d="M64 28v44m0 0l-18-18m18 18l18-18" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M32 86v6a8 8 0 008 8h48a8 8 0 008-8v-6" stroke="#ffffff" stroke-width="10" stroke-linecap="round" />
+</svg>
